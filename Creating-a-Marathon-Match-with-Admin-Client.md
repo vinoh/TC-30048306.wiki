@@ -2,7 +2,7 @@
 
 ## Install software
 
-You need the following software installed on your system to run admin client
+You need the following software installed on your system to run Admin Client
 
 * Java Development Kit (JDK) (>1.6)
 * Git
@@ -28,7 +28,7 @@ admin.bat
 
 Open a terminal and start `admin.sh`
 
-```bat 
+```ssh
 cd ~/clients/admin-clients/
 admin.sh
 ```
