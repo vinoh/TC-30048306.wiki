@@ -28,7 +28,7 @@ admin.bat
 
 Open a terminal and start `admin.sh`
 
-```ssh
+```bash
 cd ~/clients/admin-clients/
 admin.sh
 ```
